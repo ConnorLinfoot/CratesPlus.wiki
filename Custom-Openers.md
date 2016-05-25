@@ -1,0 +1,38 @@
+**WARNING: All information on this page is subject to change. The Opener API is not yet 100% and could change at any time!**
+
+This page will give basic information on what and how to create a custom "Opener" for CratesPlus.
+
+## What is an Opener
+
+An "Opener" is what CratesPlus will call when someone opens a crate. Currently, CratesPlus features two openers, one for the Basic GUI and one without anything special and just returns the winning. Any plugin can create and add an opener to CratesPlus allowing endless possibilities for opening Crates.
+
+## Requirements for an Opener
+
+Openers were added from CratesPlus v4.1 -Snapshot 3. Currently if your opener is added to a plugin with an older version of CratesPlus it will result in exceptions. I'll soon add some demo code for checking the CratesPlus version before attempting to register an Opener.
+
+## How to create an Opener
+
+To get started you'll need to import CratesPlus into your plugin, you should be able to achieve this using something such as Maven or your IDE. Once you've imported the plugin you'll need to create a new class and extend the "Opener" class from CratesPlus and override the doTask method.
+
+    public class CustomOpener extends Opener {
+    
+        public CustomOpener(Plugin plugin, String name) {
+            super(plugin, name);
+        }
+        
+        @Override
+        public void doTask() {
+            // Handle your custom code here
+        }
+        
+    }
+
+Using the doTask method you can now handle the crate opening in any way you'd like. When a player opens a crate the key removing/handling is done for you and the enabled opener will be called running the doTask method. The Opener class contains many other methods that can then be used such as getPlayer, getCrate and getWinning. To award a win to a player you can use getWinning which will return a random win and then execute the runWin(Player player) method for that.
+
+## How to regsiter an Opener
+
+Once you've created your Opener class you now need to register it for CratesPlus to be aware it exists. You can do this using the "OpenHandler" in CratesPlus. See the example code below.
+
+    CratesPlus.getOpenHandler().registerOpener(new CustomOpener(this, "Custom"));
+    
+The second argument of a Opener is the name and *must* be unique. This may change in the future.
