@@ -1,6 +1,6 @@
 **WARNING: All information on this page is subject to change. The Opener API is not yet 100% and could change at any time!**
 
-This page will give basic information on what and how to create a custom "Opener" for CratesPlus.
+This page will give basic information on what and how to register a custom "Opener" for CratesPlus.
 
 ## What is an Opener
 
@@ -8,26 +8,37 @@ An "Opener" is what CratesPlus will call when someone opens a crate. Currently, 
 
 ## Requirements for an Opener
 
-Openers were added from CratesPlus v4.1 -Snapshot 3. Currently if your opener is added to a plugin with an older version of CratesPlus it will result in exceptions. I'll soon add some demo code for checking the CratesPlus version before attempting to register an Opener.
+Openers were added from CratesPlus v4.1 -Snapshot 3. Currently, if your opener is added to a plugin with an older version of CratesPlus it will result in exceptions. I'll soon add some demo code for checking the CratesPlus version before attempting to register an Opener.
 
 ## How to create an Opener
 
-To get started you'll need to import CratesPlus into your plugin, you should be able to achieve this using something such as Maven or your IDE. Once you've imported the plugin you'll need to create a new class and extend the "Opener" class from CratesPlus and override the doTask method.
+To get started you'll need to import CratesPlus into your plugin, you should be able to achieve this using something such as Maven or your IDE. Once you've imported the plugin you'll need to create a new class and extend the "Opener" class from CratesPlus and override the doOpen, doSetup and doReopen methods.
 
-    public class CustomOpener extends Opener {
-    
-        public CustomOpener(Plugin plugin, String name) {
-            super(plugin, name);
-        }
-        
-        @Override
-        public void doTask() {
-            // Handle your custom code here
-        }
-        
-    }
+	public class CSGOOpener extends Opener {
 
-Using the doTask method you can now handle the crate opening in any way you'd like. When a player opens a crate the key removing/handling is done for you and the enabled opener will be called running the doTask method. The Opener class contains many other methods that can then be used such as getPlayer, getCrate and getWinning. To award a win to a player you can use getWinning which will return a random win and then execute the runWin(Player player) method for that.
+		public CSGOOpener(Plugin plugin, String name) {
+			super(plugin, name);
+		}
+
+		@Override
+		public void doSetup() {
+			// Handle any custom configuration loading etc 
+		}
+
+		@Override
+		public void doReopen() {
+			// What to do if they interact with the crate again after it's already opened and not finished
+		}
+
+		@Override
+		protected void doOpen() {
+			// Handle your code here
+			finish();
+		}
+
+	}
+
+Using the doOpen method you can now handle the crate opening in any way you'd like. When a player opens a crate the key removing/handling is done for you and the enabled opener will be called running the doOpen method. The Opener class contains many other methods that can then be used such as getPlayer, getCrate and getWinning. To award a win to a player you can use getWinning which will return a random win and then execute the runWin(Player player) method for that. You'll need to make sure to call the finish method once you're done. Otherwise, CratesPlus won't know you've finished.
 
 ## How to register an Opener
 
@@ -35,7 +46,7 @@ Once you've created your Opener class you now need to register it for CratesPlus
 
     CratesPlus.getOpenHandler().registerOpener(new CustomOpener(this, "Custom"));
     
-The second argument of a Opener is the name and *must* be unique. This may change in the future.
+The second argument of an Opener is the name and *must* be unique. This may change in the future.
 
 ## Full plugin example
 
