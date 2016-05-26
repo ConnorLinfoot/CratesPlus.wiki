@@ -31,7 +31,7 @@ To get started you'll need to import CratesPlus into your plugin, you should be 
 		}
 
 		@Override
-		protected void doOpen(Player player, Crate crate, Location blockLocation) {
+		public void doOpen(Player player, Crate crate, Location blockLocation) {
 			// Handle your code here
 			finish(player);
 		}
