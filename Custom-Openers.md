@@ -8,7 +8,7 @@ An "Opener" is what CratesPlus will call when someone opens a crate. Currently, 
 
 ## Requirements for an Opener
 
-Openers were added from CratesPlus v4.1 -Snapshot 3. Currently, if your opener is added to a plugin with an older version of CratesPlus it will result in exceptions. I'll soon add some demo code for checking the CratesPlus version before attempting to register an Opener.
+Openers were added from CratesPlus v4.1 -Snapshot 3, all documentation on this page is valid as of version 4.1-SNAPSHOT 5. Currently, if your opener is added to a plugin with an older version of CratesPlus it will result in exceptions. I'll soon add some demo code for checking the CratesPlus version before attempting to register an Opener.
 
 ## How to create an Opener
 
@@ -26,19 +26,19 @@ To get started you'll need to import CratesPlus into your plugin, you should be 
 		}
 
 		@Override
-		public void doReopen() {
+		public void doReopen(Player player, Crate crate, Location blockLocation) {
 			// What to do if they interact with the crate again after it's already opened and not finished
 		}
 
 		@Override
-		protected void doOpen() {
+		protected void doOpen(Player player, Crate crate, Location blockLocation) {
 			// Handle your code here
-			finish();
+			finish(player);
 		}
 
 	}
 
-Using the doOpen method you can now handle the crate opening in any way you'd like. When a player opens a crate the key removing/handling is done for you and the enabled opener will be called running the doOpen method. The Opener class contains many other methods that can then be used such as getPlayer, getCrate and getWinning. To award a win to a player you can use getWinning which will return a random win and then execute the runWin(Player player) method for that. You'll need to make sure to call the finish method once you're done. Otherwise, CratesPlus won't know you've finished.
+Using the doOpen method you can now handle the crate opening in any way you'd like. When a player opens a crate the key removing/handling is done for you and the enabled opener will be called running the doOpen method. To award a win to a player you can use getWinning which will return a random win and then execute the runWin(Player player) method for that. You'll need to make sure to call the finish method once you're done. Otherwise, CratesPlus won't know you've finished.
 
 ## How to register an Opener
 
