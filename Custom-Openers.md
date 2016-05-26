@@ -14,9 +14,9 @@ Openers were added from CratesPlus v4.1 -Snapshot 3, all documentation on this p
 
 To get started you'll need to import CratesPlus into your plugin, you should be able to achieve this using something such as Maven or your IDE. Once you've imported the plugin you'll need to create a new class and extend the "Opener" class from CratesPlus and override the doOpen, doSetup and doReopen methods.
 
-	public class CSGOOpener extends Opener {
+	public class CustomOpener extends Opener {
 
-		public CSGOOpener(Plugin plugin, String name) {
+		public CustomOpener(Plugin plugin, String name) {
 			super(plugin, name);
 		}
 
