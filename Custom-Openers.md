@@ -1,5 +1,3 @@
-**WARNING: All information on this page is subject to change. The Opener API is not yet 100% and could change at any time!**
-
 This page will give basic information on what and how to register a custom "Opener" for CratesPlus.
 
 ## What is an Opener
