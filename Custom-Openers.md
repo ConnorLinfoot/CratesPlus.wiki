@@ -6,7 +6,7 @@ An "Opener" is what CratesPlus will call when someone opens a crate. Currently, 
 
 ## Requirements for an Opener
 
-Openers were added from CratesPlus v4.1 -Snapshot 3, all documentation on this page is valid as of version 4.1-SNAPSHOT 5. Currently, if your opener is added to a plugin with an older version of CratesPlus it will result in exceptions. I'll soon add some demo code for checking the CratesPlus version before attempting to register an Opener.
+Openers were added from CratesPlus v4.1, all documentation on this page is valid as of version 4.1. Currently, if your opener is added to a plugin with an older version of CratesPlus it will result in exceptions. I'll soon add some demo code for checking the CratesPlus version before attempting to register an Opener.
 
 ## How to create an Opener
 
