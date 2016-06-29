@@ -7,5 +7,5 @@ Very basic GUI opener. Included within CratesPlus itself.
 Opener that doesn't use any GUI and just opens the crate instantly. Included within CratesPlus itself.
 
 ### [CSGO](https://www.spigotmc.org/resources/csgo-opener-cratesplus.24027/)
-CSGO like GUI opener crated by [Connor Linfoot](https://connorlinfoot.com)
+CSGO like GUI opener created by [Connor Linfoot](https://connorlinfoot.com)
 
