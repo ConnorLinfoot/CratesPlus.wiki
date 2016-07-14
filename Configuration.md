@@ -1,4 +1,4 @@
-**NOTE: This wiki page is still in progress. Information on here should work with the latest stable release of CratesPlus **
+**NOTE: This wiki page is still in progress. Information on here should work with the latest stable release of CratesPlus**
 
 CratesPlus has quite an extensive configuration file which allows you to customize many aspects of the plugin and it's behaviour. The overall structure is quite simple and admins/server owners should be able to learn it quite easily.
 
