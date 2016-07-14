@@ -16,7 +16,7 @@ Below is a list of options which are in the config.yml and a explanation of what
 * **Disable Key Swapping** Whether key dropping, putting in chests etc should be disabled. Currently dying with this option also loses the key completely. 
 * **Default Hologram Text** A list of lines which will be used by default for holograms above the crates.
 
-## Adding/Rewards Crates
+## Adding/Managing Crates
 TODO
 
 ## Adding/Managing Winnings
