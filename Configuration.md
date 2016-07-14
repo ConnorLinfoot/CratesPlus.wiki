@@ -4,6 +4,18 @@ CratesPlus has quite an extensive configuration file which allows you to customi
 
 You can view an example configuration file [here](http://pastebin.com/grPRrSXp) to also help you.
 
+## General Options
+Below is a list of options which are in the config.yml and a explanation of what they do.
+
+* **Config Version** Used to keep track of what version of CratesPlus your configuration is from. Because we want to try our best to maintain update support we store this to know when we need to update your config to work in newer versions.
+* **Metrics** Whether or not the plugin should send data to the MC Stats website. These starts are used for information purposes so I know how many people are running the plugin and on which version.
+* **Update Checks** Whether the plugin should check for updates or not.
+* **Update Branch** Which "branch" the plugin should use for finding updates, either "spigot" for the latest stable releases or "snapshot" for the latest snapshot builds.
+* **Default Opener** What should be the default opener when opening crates, find a list of openers [here](https://github.com/ConnorLinfoot/CratesPlus/wiki/List-of-Openers).
+* **Crate Protection** Whether CratesPlus should protect crates being broken by non-admins.
+* **Disable Key Swapping** Whether key dropping, putting in chests etc should be disabled. Currently dying with this option also loses the key completely. 
+* **Default Hologram Text** A list of lines which will be used by default for holograms above the crates.
+
 ## Adding/Rewards Crates
 TODO
 
