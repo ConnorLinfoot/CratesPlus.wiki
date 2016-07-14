@@ -1,3 +1,8 @@
-Welcome to the CratesPlus wiki!
+Welcome to the CratesPlus wiki, here you should be able to find some help on different aspects of the plugin. The wiki is still in early days so some information won't be on here just yet.
 
-Blah blah blah... will actually put some text here soon.
+## Contents
+
+* **[Configuration](https://github.com/ConnorLinfoot/CratesPlus/wiki/Configuration)**
+* **[Messages](https://github.com/ConnorLinfoot/CratesPlus/wiki/Messages)**
+* **[List of Openers](https://github.com/ConnorLinfoot/CratesPlus/wiki/List-of-Openers)**
+* **[Creating an Opener](https://github.com/ConnorLinfoot/CratesPlus/wiki/Custom-Openers)**
