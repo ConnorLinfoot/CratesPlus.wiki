@@ -29,6 +29,9 @@ Within the CratesPlus config.yml there should be a "Crates" section where you ca
 	  Cooldown: 3
 	  Hide Percentages: true
 	  Permission: cratesplus.crate.cratename
+	  Hologram Text:
+	   - 'Hologram Line 1'
+	   - 'Hologram Line 2'
 	  Key:
 	    Item: 'TRIPWIRE_HOOK
 	    Name: '%type% Crate Key'
@@ -47,6 +50,7 @@ Below is a list of each option valid for a crate and explanation of what they do
 * **Cooldown** The cooldown between allowing a player to open the crate.
 * **Hide Percentages** Whether or not it should hide percentages from the player in any GUI's.
 * **Permission** Permission that is required for the player to open the crate, can not be set to require no permission. 
+* **Hologram Text** What hologram text should be shown above the crate, accepts a list of strings.
 
 ## Adding/Managing Winnings
 TODO
