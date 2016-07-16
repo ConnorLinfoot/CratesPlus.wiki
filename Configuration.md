@@ -46,6 +46,7 @@ Below is a list of each option valid for a crate and explanation of what they do
 * **Preview** Whether or not the crate should show a preview of the items that can be won on left click of the crate.
 * **Cooldown** The cooldown between allowing a player to open the crate.
 * **Hide Percentages** Whether or not it should hide percentages from the player in any GUI's.
+* **Permission** Permission that is required for the player to open the crate, can not be set to require no permission. 
 
 ## Adding/Managing Winnings
 TODO
