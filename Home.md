@@ -6,3 +6,4 @@ Welcome to the CratesPlus wiki, here you should be able to find some help on dif
 * **[Messages](https://github.com/ConnorLinfoot/CratesPlus/wiki/Messages)**
 * **[List of Openers](https://github.com/ConnorLinfoot/CratesPlus/wiki/List-of-Openers)**
 * **[Creating an Opener](https://github.com/ConnorLinfoot/CratesPlus/wiki/Custom-Openers)**
+* **[Using Holograms](https://github.com/ConnorLinfoot/CratesPlus/wiki/Using-Holograms)**
