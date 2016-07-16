@@ -53,4 +53,47 @@ Below is a list of each option valid for a crate and explanation of what they do
 * **Hologram Text** What hologram text should be shown above the crate, accepts a list of strings.
 
 ## Adding/Managing Winnings
-TODO
+
+Within each crate there is a winnings section, with this you can specify different rewards that can be won. See example:
+
+	CrateName:
+	  ...
+	  Winnings:
+	    '1':
+	      Type: ITEM
+	      Item Type: IRON_SWORD
+	      Item Data: 0
+	      Percentage: 25
+	      Name '&6&lExample Sword'
+	      Amount: 1
+	      Enchantments:
+	       - 'DAMAGE_ALL-3'
+	      Lore:
+	       - 'The greatest sword!'
+	    '2':
+	      Type: COMMAND
+	      Item Type: MOB_SPAWNER
+	      Percentage: 25
+	      Commands:
+	       - 'spawner give %name% spider'
+	      Name: '&e&lSpider Spawner'
+	      Item Data: 0
+	      Amount: 1
+	      Enchantments:
+	       - 'DURABILITY-1'
+
+Below is a list of each general option valid for a winning and explanation of what they do.
+
+* **Type** Either "ITEM" or "COMMAND", depending if you want to give the player the item or have it run the specified commands.
+* **Item Type** What material to use for the item, this will depend on your CraftBukkit/Spigot version.
+* **Item Data** If you're using something such as wool you can use this option to set the data and thus changing it's color.
+* **Name** Name to be shown on the item, can be set to "NONE" for the default item name.
+* **Percentage** What percentage chance the player has to win this item, all percentages inside a crate must not add up to more than 100%. You can use a decimal if needed.
+* **Amount** The amount of the item to give.
+* **Enchantments** Enchantments to apply to the item.
+* **Lore** Lore to apply to the item.
+
+
+### Running commands for a win
+
+Using the "Type" option you can specify to have a "COMMAND" type. This means instead of giving the player whichever item is displayed it will run the commands entered into the config file. When using the "COMMAND" type make sure you have a list of commands to be ran, see example of the Spider Spawner above.
