@@ -40,6 +40,7 @@ Below is a list of each option valid for a crate and explanation of what they do
 
 * **Knockback** Knocks the player back by this amount when they try to open a crate but don't have a key, set to 0 to disable.
 * **Broadcast** Whether or not it should send a server wide broadcast when the crate is opened by a player.
+* **Firework** Whether or not it should launch a random firework when the crate is opened by a player.
 
 ## Adding/Managing Winnings
 TODO
