@@ -1,4 +1,4 @@
-From CratesPlus v4.1 the built in hologram handler was deprecated in favor of using an external API. From CratesPlus v5.0 there will be no build in hologram handler and the plugin will require an external plugin to be installed to use this feature.
+From CratesPlus v4.1 the built in hologram handler was deprecated in favor of using an external API. From CratesPlus v5.0 there will be no built in hologram handler and the plugin will require an external plugin to be installed to use this feature.
 
 You can currently install one of the plugins below for Holograms to work correctly
 
