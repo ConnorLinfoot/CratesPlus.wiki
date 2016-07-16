@@ -43,6 +43,9 @@ Below is a list of each option valid for a crate and explanation of what they do
 * **Firework** Whether or not it should launch a random firework when the crate is opened by a player.
 * **Color** Which color should be used for the crate name is certain places. Takes any valid [ChatColor](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/ChatColor.html).
 * **Block** Which block the crate should be when placed, this should be the material of the block and will depend on your version of CraftBukkit/Spigot. 
+* **Preview** Whether or not the crate should show a preview of the items that can be won on left click of the crate.
+* **Cooldown** The cooldown between allowing a player to open the crate.
+* **Hide Percentages** Whether or not it should hide percentages from the player in any GUI's.
 
 ## Adding/Managing Winnings
 TODO
