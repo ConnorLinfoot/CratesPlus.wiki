@@ -17,7 +17,24 @@ Below is a list of options which are in the config.yml and a explanation of what
 * **Default Hologram Text** A list of lines which will be used by default for holograms above the crates.
 
 ## Adding/Managing Crates
-TODO
+Within the CratesPlus config.yml there should be a "Crates" section where you can add crates in the format below:
+
+	CrateName:
+	  Knockback: 0.5
+	  Broadcast: false
+	  Firework: false
+	  Color: GREEN
+	  Block: ENDER_CHEST
+	  Preview: true
+	  Cooldown: 3
+	  Hide Percentages: true
+	  Permission: cratesplus.crate.cratename
+	  Key:
+	    Item: 'TRIPWIRE_HOOK
+	    Name: '%type% Crate Key'
+	    Enchanted: true
+	  Winnings:
+	    **WINNINGS GO HERE**
 
 ## Adding/Managing Winnings
 TODO
