@@ -97,13 +97,3 @@ Below is a list of each general option valid for a winning and explanation of wh
 ### Running commands for a win
 
 Using the "Type" option you can specify to have a "COMMAND" type. This means instead of giving the player whichever item is displayed it will run the commands entered into the config file. When using the "COMMAND" type make sure you have a list of commands to be ran, see example of the Spider Spawner above.
-
-## Config Debugging
-Below are some pointers that should help debugging issues with the configuration file. If you're still having issues with your config you can open an issue on the Github issues page and send us a copy of your config.yml and other information about your server.
-
-### Config file keeps resetting
-If your config.yml keeps getting reset to no crates and all default settings it's likely that your YAML file either isn't valid or that you have some sort of weird character. For example, the § character can cause issues if it's not within quotes to make sure Bukkit know it is a string. If you want to also check your file is a valid YAML, you can do so using a [YAML Parser](http://yaml-online-parser.appspot.com)
-
-### Items/Winnings aren't showing in my crate
-This could be because the items showing are either invalid, or you've they add up to more than 100% percentage in your crate and therefore it will ignore all remaining winnings.
-
