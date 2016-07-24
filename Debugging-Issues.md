@@ -5,7 +5,7 @@ Below are some pointers that should help debugging issues with the configuration
 If your config.yml keeps getting reset to no crates and all default settings it's likely that your YAML file either isn't valid or that you have some sort of weird character. For example, the § character can cause issues if it's not within quotes to make sure Bukkit know it is a string. If you want to also check your file is a valid YAML, you can do so using a [YAML Parser](http://yaml-online-parser.appspot.com)
 
 ### Items/Winnings aren't showing in my crate
-This could be because the items showing are either invalid, or you've they add up to more than 100% percentage in your crate and therefore it will ignore all remaining winnings.
+This could be because the items showing are either invalid, or they add up to more than 100% in your crate and therefore it will ignore all remaining winnings.
 
 ### Players can't open crates
 By default, CratesPlus does not feature a permission for opening crates. As long as you don't have the "Permission" option set everyone should be able to open the crate. If players can not open crates it will likely be because of another plugin, usually it's caused by WorldGuard. In which case you would need to make sure you have the interact and chest-allow flags enabled in your region for the crates. Sometimes this can also be caused by spawn-protection enabled in the server.properties file. It's recommended to turn this off and use a region plugin for handling spawns.
