@@ -1,4 +1,3 @@
-## CratesPlus Debugging
 Below are some pointers that should help debugging issues with the configuration file and other aspects of the plugin. If you're still having issues with your config you can open an issue on the Github issues page and send us a copy of your config.yml and other information about your server.
 
 ### Config file keeps resetting
