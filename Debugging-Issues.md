@@ -13,7 +13,7 @@ By default, CratesPlus does not feature a permission for opening crates. As long
 ### The commands aren't working
 Check that you're using valid placeholders, these are listed at the top of the config.yml. If you're still having issues check the console as you should see messages when commands are ran and it may help debug the issue. If you can't work it out post an issue with your config etc.
 
-### Holograms are still showing
+### Holograms are still showing after removing a crate
 If the hologram is still showing after a restart open your data.yml and find the line matching your location. The data.yml stores locations in lists per crate as the following format: "world|xCord|yCord|zCord"
 
 ### Still having issues?
