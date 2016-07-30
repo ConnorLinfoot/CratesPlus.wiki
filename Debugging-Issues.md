@@ -15,5 +15,8 @@ Check that you're using valid placeholders, these are listed at the top of the c
 ### Holograms are still showing after removing a crate
 If the hologram is still showing after a restart open your data.yml and find the line matching your location. The data.yml stores locations in lists per crate as the following format: "world|xCord|yCord|zCord"
 
+### CratesPlus does not support my version
+If you receive a warning saying CratesPlus hasn't been "officially tested" with your version this means you're running a new version of Bukkit that CratesPlus does not yet recognize. The plugin should still work but may have bugs. If you get an error stating CratesPlus does not support your version then you're either running an older version than 1.7 or there's an issue with it getting your version. If you wish to continue you can add "Ignore Version" to your config.yml and set it to true and it will run using 1.7 compatible code.
+
 ### Still having issues?
 If you're still having issues that you can't work out you can open an issue request [here](https://github.com/ConnorLinfoot/CratesPlus/issues/new) make sure to let me know what you've tried so far to fix your issue.
