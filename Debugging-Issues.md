@@ -1,7 +1,7 @@
 Below are some pointers that should help debugging issues with the configuration file and other aspects of the plugin. If you're still having issues with your config you can open an issue on the Github issues page and send us a copy of your config.yml and other information about your server.
 
 ### Config file keeps resetting
-If your config.yml keeps getting reset to no crates and all default settings it's likely that your YAML file either isn't valid or that you have some sort of weird character. For example, the § character can cause issues if it's not within quotes to make sure Bukkit know it is a string. If you want to also check your file is a valid YAML, you can do so using a [YAML Parser](http://yaml-online-parser.appspot.com)
+If your config.yml keeps getting reset to no crates and all default settings it's likely that your YAML file either isn't valid or that you have some sort of weird character. For example, the § character can cause issues if it's not within quotes to make sure Bukkit knows it is a string. If you want to also check your file is a valid YAML, you can do so using a [YAML Parser](http://yaml-online-parser.appspot.com)
 
 ### Items/Winnings aren't showing in my crate
 This could be because the items showing are either invalid, or they add up to more than 100% in your crate and therefore it will ignore all remaining winnings.
