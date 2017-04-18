@@ -41,7 +41,7 @@ Within the CratesPlus config.yml there should be a "Crates" section where you ca
 	    **WINNINGS GO HERE**
 
 Below is a list of each option valid for all crate types and explanation of what they do.
-* **Type** What crate type this crate should be, see [Crate Types](https://github.com/ConnorLinfoot/CratesPlus/wiki/Crate-Types-(v5))
+* **Type** What crate type this crate should be, see [Crate Types](https://github.com/ConnorLinfoot/CratesPlus/wiki/Crate-Types-(v5)) for a list of types and per type configuration.
 * **Broadcast** Whether or not it should send a server wide broadcast when the crate is opened by a player.
 * **Firework** Whether or not it should launch a random firework when the crate is opened by a player.
 * **Color** Which color should be used for the crate name is certain places. Takes any valid [ChatColor](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/ChatColor.html).
