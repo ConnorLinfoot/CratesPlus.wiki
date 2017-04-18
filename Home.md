@@ -12,3 +12,4 @@ Welcome to the CratesPlus wiki, here you should be able to find some help on dif
 ## Version 5 Contents
 * **[Configuration](https://github.com/ConnorLinfoot/CratesPlus/wiki/Configuration-(v5))**
 * **[Crate Types](https://github.com/ConnorLinfoot/CratesPlus/wiki/Crate-Types-(v5))**
+* **[Creating an Opener](https://github.com/ConnorLinfoot/CratesPlus/wiki/Custom-Openers-(v5))**
