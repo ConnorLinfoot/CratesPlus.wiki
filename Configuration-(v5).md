@@ -20,6 +20,7 @@ Below is a list of options which are in the config.yml and a explanation of what
 Within the CratesPlus config.yml there should be a "Crates" section where you can add crates in the format below:
 
 	CrateName:
+	  Type: KeyCrate
 	  Knockback: 0.5
 	  Broadcast: false
 	  Firework: false
@@ -39,18 +40,13 @@ Within the CratesPlus config.yml there should be a "Crates" section where you ca
 	  Winnings:
 	    **WINNINGS GO HERE**
 
-Below is a list of each option valid for a crate and explanation of what they do.
-
-* **Knockback** Knocks the player back by this amount when they try to open a crate but don't have a key, set to 0 to disable.
+Below is a list of each option valid for all crate types and explanation of what they do.
+* **Type** What crate type this crate should be, see [Crate Types](https://github.com/ConnorLinfoot/CratesPlus/wiki/Crate-Types-(v5))
 * **Broadcast** Whether or not it should send a server wide broadcast when the crate is opened by a player.
 * **Firework** Whether or not it should launch a random firework when the crate is opened by a player.
 * **Color** Which color should be used for the crate name is certain places. Takes any valid [ChatColor](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/ChatColor.html).
 * **Block** Which block the crate should be when placed, this should be the material of the block and will depend on your version of CraftBukkit/Spigot. 
-* **Preview** Whether or not the crate should show a preview of the items that can be won on left click of the crate.
-* **Cooldown** The cooldown between allowing a player to open the crate.
-* **Hide Percentages** Whether or not it should hide percentages from the player in any GUI's.
-* **Permission** Permission that is required for the player to open the crate, can not be set to require no permission. 
-* **Hologram Text** What hologram text should be shown above the crate, accepts a list of strings.
+* **Permission** Permission that is required for the player to open the crate, leave not set to require no permission. 
 
 ## Adding/Managing Winnings
 
