@@ -12,7 +12,7 @@ Openers were added from CratesPlus v4.1, all documentation on this page is valid
 
 ## How to create an Opener
 
-To get started you'll need to import CratesPlus into your plugin, you should be able to achieve this using something such as Maven or your IDE. Once you've imported the plugin you'll need to create a new class and extend the "Opener" class from CratesPlus and override the doOpen, doSetup, doReopen and doesSupport methods.
+To get started you'll need to import CratesPlus into your plugin, you should be able to achieve this using something such as Maven or your IDE. Once you've imported the plugin you'll need to create a new class and extend the `Opener` class from CratesPlus and override the `doOpen`, `doSetup`, `doReopen` and `doesSupport` methods.
 
 	public class CustomOpener extends Opener {
 
@@ -33,6 +33,7 @@ To get started you'll need to import CratesPlus into your plugin, you should be 
 		@Override
 		public void doOpen(Player player, Crate crate, Location blockLocation) {
 			// Handle your code here
+			crate.handleWin(player); // Handle a win, you can also pass a "Winning" manually if required
 			finish(player);
 		}
 
@@ -47,11 +48,15 @@ Using the doOpen method you can now handle the crate opening in any way you'd li
 
 ## How to register an Opener
 
-Once you've created your Opener class you now need to register it for CratesPlus to be aware it exists. You can do this using the "OpenHandler" in CratesPlus. See the example code below.
+Once you've created your Opener class you now need to register it for CratesPlus to be aware it exists. You can do this using the `OpenHandler` in CratesPlus. See the example code below.
 
     CratesPlus.getOpenHandler().registerOpener(new CustomOpener(this, "Custom"));
     
 The second argument of an Opener is the name and *must* be unique. This may change in the future.
+
+## Updating an Opener for CratesPlus v5
+
+With CratesPlus v5 a few changes have been made due to a lot of overall re-structure to the main plugin. You'll need to override the `doesSupport` method to define what crate types your Opener supports. getWinning is also no longer valid and you should use crate#handleWin instead.
 
 ## Full plugin example
 
